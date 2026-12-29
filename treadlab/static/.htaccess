@@ -1,7 +1,7 @@
 # TreadLab — static web app, safe to drop into a subfolder of a WordPress
 # site (e.g. /treadlab/). This file keeps WordPress and the usual caching
 # plugins out of the way; it is ignored by TreadLab.bat on Windows and by
-# hosts that don't run Apache (see the README for nginx).
+# hosts that don't run Apache (see DEVELOPING.md for nginx).
 
 # 1. Serve this folder's files directly. WordPress's front controller must
 #    not rewrite anything under here.
