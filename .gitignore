@@ -1,0 +1,35 @@
+# Bundled Python runtime (~26 MB of third-party binaries). Keep it out of
+# git: it is a redistribution of python.org's embeddable build, and anyone
+# cloning can use their own Python -- TreadLab needs no packages at all.
+python-embed/
+
+# FTP/manual upload build. The GitHub Pages copy lives in docs/ and IS
+# committed, because Pages serves it directly.
+web/
+
+# Generated test fixtures: recreate with
+#   python tests/make_golden.py
+treadlab/static/_test/golden/
+
+# Your own activity files. They carry GPS start points and heart rate, and
+# this repository is public. Both cases: git can be case-sensitive.
+# Keep in step with SKIP_ENDINGS in tools/verify.py.
+*.fit
+*.FIT
+*.gpx
+*.GPX
+*.tcx
+*.TCX
+*.csv
+*.CSV
+
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
